@@ -46,12 +46,13 @@ export function triple(n) {
 
 // ✍️ TU TURNO ─────────────────────────────────────────────────────────────────────────────────
 // ✍️ 6.1 · sumar(lista): la suma de todos los números.  sumar([4, 1, 5]) → 10 · sumar([]) → 0
-export function sumar(lista) { 
-  let sumar = 0;
-    for(let n of lista) {
-    sumar += n;
+export function sumar(lista) {
+  let suma = 0; 
+  for (const n of lista) {
+    suma += n;
   }
-  return sumar;
+  return suma;
+
   throw new Error("Sin hacer");
 }
 

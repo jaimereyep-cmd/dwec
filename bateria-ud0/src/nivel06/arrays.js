@@ -81,7 +81,13 @@ export function maximo(lista) {
 }
 
 // ✍️ 6.4 · contiene(lista, valor): true si el valor está en la lista; false si no.  contiene([1, 2, 3], 2) → true
-export function contiene(lista, valor) {
+export function contiene(lista, valor) { 
+  for (const n of lista){
+    if (n === valor) {
+      return true;
+    }
+  }
+  return false;
   throw new Error("Sin hacer");
 }
 

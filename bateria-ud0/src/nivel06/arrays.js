@@ -69,7 +69,14 @@ export function media(lista) {
 
 // ✍️ 6.3 · maximo(lista): el número más grande.  maximo([3, 9, 2]) → 9 · maximo([-5, -2]) → -2
 //          Truco: empieza suponiendo que el mayor es el PRIMERO, y recorre la lista buscando uno más grande.
-export function maximo(lista) {
+export function maximo(lista) { 
+  let contador = lista[0];
+  for (const n of lista) {
+    if (n > contador){
+      contador = n
+    }
+  }
+  return contador;
   throw new Error("Sin hacer");
 }
 

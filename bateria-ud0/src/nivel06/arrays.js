@@ -52,13 +52,18 @@ export function sumar(lista) {
     suma += n;
   }
   return suma;
-
   throw new Error("Sin hacer");
 }
 
 // ✍️ 6.2 · media(lista): la media (la suma entre cuántos hay). USA tu función sumar. Si la lista está vacía, 0.
 //          media([4, 6, 8]) → 6
-export function media(lista) {
+export function media(lista) { 
+  if (lista.length === 0) {
+    return 0;
+  } else { 
+    let calculo = sumar(lista) / lista.length;
+  return calculo;
+  }
   throw new Error("Sin hacer");
 }
 

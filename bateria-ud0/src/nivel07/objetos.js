@@ -52,6 +52,7 @@ export function crearProducto(nombre, precio) {
 
 // ✍️ 7.2 · presentar(persona): "Me llamo Ana y tengo 20 años"
 export function presentar(persona) {
+  return `Me llamo ${persona.nombre} y tengo ${persona.edad} años`
   throw new Error("Sin hacer");
 }
 

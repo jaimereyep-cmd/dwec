@@ -30,14 +30,23 @@ export function esMayor(persona) {
 
 // 🔁 REPASO DEL NIVEL 6 ───────────────────────────────────────────────────────────────────────
 // 🔁 7.r · ¿Cuántos números de la lista son mayores que n?  contarMayoresQue([3, 8, 10, 1], 5) → 2
-export function contarMayoresQue(lista, n) {
+export function contarMayoresQue(lista, n) { 
+  let mayores = 0;
+  for (const x of lista) {
+    if (x > n) {
+      mayores++;
+    }
+  }
+  return mayores;
   throw new Error("Sin hacer");
 }
 
 // ✍️ TU TURNO ─────────────────────────────────────────────────────────────────────────────────
 // ✍️ 7.1 · crearProducto(nombre, precio): un objeto con nombre, precio y disponible: true.
 //          crearProducto("Teclado", 25) → { nombre: "Teclado", precio: 25, disponible: true }
-export function crearProducto(nombre, precio) {
+export function crearProducto(nombre, precio) { 
+  const producto = { nombre: nombre, precio: precio, disponible: true };
+  return producto;
   throw new Error("Sin hacer");
 }
 

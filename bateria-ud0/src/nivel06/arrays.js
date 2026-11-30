@@ -93,7 +93,14 @@ export function contiene(lista, valor) {
 
 // ✍️ 6.5 · soloAprobados(notas): una lista NUEVA solo con las notas de 5 o más, en el mismo orden.
 //          soloAprobados([7, 3, 5, 4]) → [7, 5]
-export function soloAprobados(notas) {
+export function soloAprobados(notas) { 
+  const aprobados = [];
+  for (const n of notas){
+    if (n >= 5) {
+      aprobados.push(n);
+    }
+  }
+  return aprobados;
   throw new Error("Sin hacer");
 }
 

@@ -14,10 +14,10 @@
 
 // 🔮 PREDICCIONES
 export const predicciones = {
-  p1: undefined, // const p = { nombre: "Ana", edad: 20 }; p.edad
-  p2: undefined, // const p = { nombre: "Ana", edad: 20 }; p["nombre"]
-  p3: undefined, // const p = { nombre: "Ana", edad: 20 }; p.ciudad      ← (si crees que nada, escribe "nada")
-  p4: undefined, // const p = { a: 1, b: 2 }; let n = 0; for (const k in p) { n++; } n
+  p1: 20, // const p = { nombre: "Ana", edad: 20 }; p.edad
+  p2: "Ana", // const p = { nombre: "Ana", edad: 20 }; p["nombre"]
+  p3: "nada", // const p = { nombre: "Ana", edad: 20 }; p.ciudad      ← (si crees que nada, escribe "nada")
+  p4: 2, // const p = { a: 1, b: 2 }; let n = 0; for (const k in p) { n++; } n
 };
 
 // 👀 EJEMPLO RESUELTO ─────────────────────────────────────────────────────────────────────────

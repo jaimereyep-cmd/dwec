@@ -106,6 +106,11 @@ export function soloAprobados(notas) {
 
 // ✍️ 6.6 · alReves(lista): una lista NUEVA con los mismos elementos en orden contrario, sin cambiar la original.
 //          alReves([1, 2, 3]) → [3, 2, 1]      (pista: un for que vaya desde el último hasta el 0)
-export function alReves(lista) {
+export function alReves(lista) { 
+  const revertido = [];
+  for (let i = lista.length -1; i >= 0; i--) {
+    revertido.push(lista[i]);
+  }
+  return revertido;
   throw new Error("Sin hacer");
 }

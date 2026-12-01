@@ -58,24 +58,39 @@ export function presentar(persona) {
 
 // ✍️ 7.3 · leerCampo(objeto, campo): el valor de la propiedad cuyo NOMBRE está en la variable campo.
 //          leerCampo({ nombre: "Ana", edad: 20 }, "edad") → 20       (ojo: objeto.campo busca una propiedad llamada «campo»)
-export function leerCampo(objeto, campo) {
+export function leerCampo(objeto, campo) { 
+  return objeto[campo];
   throw new Error("Sin hacer");
 }
 
 // ✍️ 7.4 · cumplirAnios(persona): una persona NUEVA igual, pero con un año más. La original no cambia.
 //          cumplirAnios({ nombre: "Ana", edad: 20 }) → { nombre: "Ana", edad: 21 }
-export function cumplirAnios(persona) {
+export function cumplirAnios(persona) { 
+  return { ...persona, edad: persona.edad + 1 };
   throw new Error("Sin hacer");
 }
 
 // ✍️ 7.5 · rebajar(producto, euros): un producto NUEVO con el precio rebajado esos euros, pero nunca por debajo de 0.
 //          rebajar({ nombre: "Ratón", precio: 15 }, 5) → { nombre: "Ratón", precio: 10 } · con 20 euros → precio 0
-export function rebajar(producto, euros) {
+export function rebajar(producto, euros) { 
+  if (euros > producto.precio) {
+  return { ...producto, precio: (producto.precio * 0)};
+  } else {
+  return { ...producto, precio: producto.precio - euros };
+  }
   throw new Error("Sin hacer");
 }
 
 // ✍️ 7.6 · describir(objeto): todas sus propiedades en una línea, «clave: valor» separadas por coma y espacio.
 //          describir({ nombre: "Ana", edad: 20 }) → "nombre: Ana, edad: 20"      (con for…in y un acumulador)
-export function describir(objeto) {
+export function describir(objeto) { 
+  let texto = "";
+  for (const clave in objeto) { 
+    if (texto === "") {
+      texto = clave + ": " + objeto[clave];
+    } else {
+      texto += ", " + clave + ": " + objeto[clave];}
+    }
+  return texto;
   throw new Error("Sin hacer");
 }

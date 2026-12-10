@@ -31,7 +31,8 @@ export function agotados(productos) {
 
 // 🔁 REPASO DEL NIVEL 7 ───────────────────────────────────────────────────────────────────────
 // 🔁 8.r · etiqueta(producto): "Teclado · 25 €"
-export function etiqueta(producto) {
+export function etiqueta(producto) { 
+  return `${producto.nombre} · ${producto.precio} €`
   throw new Error("Sin hacer");
 }
 

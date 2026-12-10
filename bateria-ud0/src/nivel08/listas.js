@@ -38,17 +38,20 @@ export function etiqueta(producto) {
 
 // ✍️ TU TURNO ─────────────────────────────────────────────────────────────────────────────────
 // ✍️ 8.1 · baratos(productos, maximo): los productos que cuestan maximo o menos.
-export function baratos(productos, maximo) {
+export function baratos(productos, maximo) { 
+  return productos.filter((p) => p.precio <= maximo);
   throw new Error("Sin hacer");
 }
 
 // ✍️ 8.2 · buscar(productos, nombre): el producto con ese nombre, o undefined si no está.
-export function buscar(productos, nombre) {
+export function buscar(productos, nombre) { 
+  return productos.find((p) => p.nombre === nombre);
   throw new Error("Sin hacer");
 }
 
 // ✍️ 8.3 · valorDelAlmacen(productos): lo que vale todo el almacén: la suma de precio × stock de cada producto.
-export function valorDelAlmacen(productos) {
+export function valorDelAlmacen(productos) { 
+  return productos.reduce((total, p) => total + p.precio * p.stock, 0)
   throw new Error("Sin hacer");
 }
 

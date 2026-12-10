@@ -15,10 +15,10 @@
 
 // 🔮 PREDICCIONES
 export const predicciones = {
-  p1: undefined, // [1, 2, 3].map((n) => n * 2)
-  p2: undefined, // [1, 2, 3, 4].filter((n) => n > 2)
-  p3: undefined, // [5, 8, 12].find((n) => n > 6)
-  p4: undefined, // [1, 2, 3].reduce((suma, n) => suma + n, 0)
+  p1: [2, 4, 6], // [1, 2, 3].map((n) => n * 2) map: nueva lista modificada.
+  p2: [3, 4], // [1, 2, 3, 4].filter((n) => n > 2) filter: nueva lista de de los que cumplen condicion.
+  p3: 8, // [5, 8, 12].find((n) => n > 6) find: devuelve el primero que cumple la condicion.
+  p4: 6, // [1, 2, 3].reduce((suma, n) => suma + n, 0) reduce: suma desde 0.
 };
 
 // 👀 EJEMPLO RESUELTO ─────────────────────────────────────────────────────────────────────────
